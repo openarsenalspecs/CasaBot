@@ -1,93 +1,167 @@
 # CasaBot
 
+CasaBot is an open-source AI-powered real estate companion that continuously monitors property listings and delivers personalized alerts, market insights, and intelligent answers about your target housing market.
 
+**Your AI Companion in Real Estate**
 
-## Getting started
+---
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## Overview
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+CasaBot allows users to define precise home-buying criteria and automatically tracks listings across supported data sources. It analyzes new properties, market trends, pricing changes, and inventory levels to help users make informed real estate decisions without manual searching.
 
-## Add your files
+---
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+## Core Features
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/Roxanne_Ardary/casabot.git
-git branch -M main
-git push -uf origin main
-```
+### Smart Property Matching
+- Define exact search criteria:
+  - Location (ZIP, city, neighborhood)
+  - Price range
+  - Bedrooms / bathrooms
+  - Property type (house, condo, townhouse, etc.)
+  - Lot size, square footage, year built
+  - Custom filters (HOA, garage, waterfront, etc.)
+- Automatically matches incoming listings to saved profiles
 
-## Integrate with your tools
+### Real-Time Listing Monitoring
+- Continuously scans supported listing sources
+- Detects:
+  - New listings
+  - Price reductions
+  - Status changes (active → pending → sold)
+- Prevents missed opportunities with automated alerts
 
-* [Set up project integrations](https://gitlab.com/Roxanne_Ardary/casabot/-/settings/integrations)
+### Daily AI Market Reports
+- Automated daily or scheduled summaries
+- Includes:
+  - New matching listings
+  - Price movement highlights
+  - Market inventory changes
+  - Notable trends in your target area
 
-## Collaborate with your team
+### AI Real Estate Assistant
+Ask questions like:
+- “Is this market trending up or down?”
+- “How long are homes staying on the market?”
+- “How many active, pending, and sold listings are there?”
+- “What is the average price per square foot in this ZIP?”
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+### Market Analytics Dashboard
+- Active vs pending vs sold breakdowns
+- Days-on-market tracking
+- Price trend graphs over time
+- Inventory heatmaps (optional extension)
+- Comparable property insights
 
-## Test and Deploy
+### Alert System
+- Email notifications for:
+  - New matching listings
+  - Price drops
+  - Market shifts
+- Extensible webhook support (Slack, Telegram, etc.)
 
-Use the built-in continuous integration in GitLab.
+---
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+## Tech Stack
 
-***
+### Backend
+- Python 3.11+
+- FastAPI (REST API layer)
+- Pydantic (data validation)
 
-# Editing this README
+### Data Collection
+- RESO Web API (MLS integration where available)
+- Scrapy / BeautifulSoup (controlled scraping layer)
+- Async ingestion pipelines
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+### Database
+- PostgreSQL (core relational data)
+- PostGIS (geospatial queries)
+- Redis (caching + job queues)
 
-## Suggestions for a good README
+### Search & Analytics
+- Elasticsearch (fast filtering and search)
+- pgvector (semantic search for AI matching and embeddings)
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+### AI Layer
+- LLM integration for:
+  - Market Q&A
+  - Listing summarization
+  - Trend interpretation
+- Python-based analytics:
+  - pandas
+  - NumPy
+  - scikit-learn (optional predictive modeling)
 
-## Name
-Choose a self-explaining name for your project.
+### Frontend
+- Next.js (React)
+- Tailwind CSS
+- Chart.js or D3.js (market visualizations)
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+### Background Processing
+- Celery + Redis (task scheduling)
+- APScheduler (lightweight alternative)
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+### DevOps
+- Docker (local development)
+- Docker Compose (multi-service orchestration)
+- Kubernetes-ready deployment structure (optional)
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+---
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+## System Workflow
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+1. User defines home criteria and preferences
+2. CasaBot stores search profiles in database
+3. Background workers ingest listing data continuously
+4. Matching engine filters listings against user criteria
+5. AI layer analyzes and summarizes relevant data
+6. Alerts and reports are generated and delivered daily
+7. User interacts with AI assistant for market insights
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+---
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+## Open Source License
+
+CasaBot is licensed under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.
+
+Any network-deployed version of this software must also remain open source under the same license.
+
+See `License` for full details.
+
+---
+
+## License & Notice Requirements
+
+CasaBot is released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
+By contributing to this project, you agree that your contributions will also be released under this license.
+
+Please note the following:
+
+- All contributions must comply with the **AGPL-3.0+** terms.  
+- Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
+- The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
+  Any update that adds new contributors or modifies attribution should also update `notice.md`. 
+- When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
+- Network-deployed versions of this software must also remain fully AGPL-3.0+ compliant, including exposure of source code modifications when applicable under the license.
+
+For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
+
+---
 
 ## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+Contributions are welcome and encouraged.
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+- Fork the repository
+- Create a feature branch
+- Submit a pull request with clear descriptions
+- Ensure compliance with AGPL-3.0+
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+---
 
-## License
-For open source projects, say how it is licensed.
+## Vision
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+CasaBot is designed to replace fragmented home search tools with a unified AI system that continuously monitors the market, explains trends, and ensures you never miss a property that fits your criteria.  
