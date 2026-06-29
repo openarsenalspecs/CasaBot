@@ -96,3 +96,6 @@ Use GitLab issues to:
 ## Thank You
 
 Your contributions help make CasaBot a more powerful, transparent, and useful tool for home buyers everywhere.
+
+**Open Arsenal Hub**  
+https://gitlab.com/Roxanne_Ardary/open-arsenal-specs
