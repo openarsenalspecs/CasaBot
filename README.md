@@ -165,3 +165,6 @@ Contributions are welcome and encouraged.
 ## Vision
 
 CasaBot is designed to replace fragmented home search tools with a unified AI system that continuously monitors the market, explains trends, and ensures you never miss a property that fits your criteria.  
+
+**Open Arsenal Hub**  
+https://gitlab.com/Roxanne_Ardary/open-arsenal-specs
