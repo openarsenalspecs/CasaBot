@@ -62,7 +62,8 @@ Please note the following:
 
 - All contributions must comply with the **AGPL-3.0+** terms.  
 - Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
-  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.  
+- CasaBot specificiations are free to use with attribution. A Specification Branding License can be negotiated upon request.
 - The project's `notice.md` file tracks attribution requirements and contributor acknowledgments. Any updates that add contributors or modify attribution must also update `notice.md`.
 - When submitting a pull request, ensure all new files maintain proper attribution where applicable.
 - Network-deployed versions of CasaBot must remain fully AGPL-3.0+ compliant, including source availability for modifications as required by the license.
@@ -98,4 +99,4 @@ Use GitLab issues to:
 Your contributions help make CasaBot a more powerful, transparent, and useful tool for home buyers everywhere.
 
 **Open Arsenal Hub**  
-https://gitlab.com/Roxanne_Ardary/open-arsenal-specs
+[https://gitlab.com/Roxanne_Ardary/open-arsenal-specs](https://gitlab.com/Roxanne_Ardary/open-arsenal-specs) 
