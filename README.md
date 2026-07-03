@@ -122,13 +122,20 @@ Ask questions like:
 
 ---
 
-## Open Source License
+## Specification Branding License (SBL)
+### Standard
+- Fully AGPL-3.0+ compliant system
+- Copyleft enforced for network deployments
+- Required attribution:
+  - Roxanne Ardary
+  - https://www.roxanneardary.com/
 
-CasaBot is licensed under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.
+### Optional
 
-Any network-deployed version of this software must also remain open source under the same license.
-
-See `License` for full details.
+- **Specification Branding License (SBL)**
+  - Attribution-free commercial deployment
+  - Pricing based on scale, usage, and deployment scope
+  [https://roxanneardary.com/casabot/](https://roxanneardary.com/casabot/)
 
 ---
 
@@ -141,7 +148,8 @@ Please note the following:
 
 - All contributions must comply with the **AGPL-3.0+** terms.  
 - Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
-  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.  
+- CasaBot specificiations are free to use with attribution. A Specification Branding License can be negotiated upon request.
 - The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
   Any update that adds new contributors or modifies attribution should also update `notice.md`. 
 - When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
@@ -167,4 +175,4 @@ Contributions are welcome and encouraged.
 CasaBot is designed to replace fragmented home search tools with a unified AI system that continuously monitors the market, explains trends, and ensures you never miss a property that fits your criteria.  
 
 **Open Arsenal Hub**  
-https://gitlab.com/Roxanne_Ardary/open-arsenal-specs
+[https://gitlab.com/Roxanne_Ardary/open-arsenal-specs](https://gitlab.com/Roxanne_Ardary/open-arsenal-specs) 
