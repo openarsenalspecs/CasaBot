@@ -63,7 +63,7 @@ Please note the following:
 - All contributions must comply with the **AGPL-3.0+** terms.  
 - Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
   **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.  
-- CasaBot specificiations are free to use with attribution. A Specification Branding License can be negotiated upon request.
+- CasaBot specificiations are free to use with attribution. A Specification Branding License can be negotiated upon request. [https://roxanneardary.com/casabot/](https://roxanneardary.com/casabot/)  
 - The project's `notice.md` file tracks attribution requirements and contributor acknowledgments. Any updates that add contributors or modify attribution must also update `notice.md`.
 - When submitting a pull request, ensure all new files maintain proper attribution where applicable.
 - Network-deployed versions of CasaBot must remain fully AGPL-3.0+ compliant, including source availability for modifications as required by the license.
